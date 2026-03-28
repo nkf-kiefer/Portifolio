@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="IFMG">
+  <defs>
+    <linearGradient id="ifmgBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#003d24"/>
+      <stop offset="100%" stop-color="#006b3f"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="22" fill="url(#ifmgBg)"/>
+  <text x="64" y="80" text-anchor="middle" fill="#ffffff" font-family="system-ui,Segoe UI,sans-serif" font-weight="800" font-size="40" letter-spacing="-0.04em">IFMG</text>
+</svg>

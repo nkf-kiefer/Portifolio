@@ -38,4 +38,18 @@ yarn-error.log*
 
 # typescript
 *.tsbuildinfo
-next-env.d.ts
+
+# eslint
+.eslintcache
+
+# Documentação local (instruções de manutenção — não versionar)
+COMO-ALIMENTAR-DADOS.local.md
+docs/*.local.md
+*.local.md
+
+# Arquivos pessoais / CV com nome alternativo
+curriculo_natalia*
+**/curriculo_natalia*
+
+# Cópias locais em public (não versionar — use conteudos/ + sync)
+public/_local/

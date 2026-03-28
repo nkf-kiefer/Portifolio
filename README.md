@@ -31,6 +31,8 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 
 ## Deploy on Vercel
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Import this repository on [Vercel](https://vercel.com/new). Use the **project root** as this folder (`natalia-portfolio` if the repo contains the monorepo parent, or the repo root if this app is the only content).
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+The `prebuild` script runs `scripts/sync-conteudos.mjs`, which merges `conteudos/` into `public/conteudos` (including `conteudos/resume/` for the English résumé). Keep `public/conteudos` in Git for a complete production build if the sync source is partial.
+
+Check out the [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
